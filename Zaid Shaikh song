@@ -3,83 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>My Song 🎵</title>
+<title>My Lyrics 🎵</title>
 
 <style>
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px 15px;
 }
 
-body{
-    min-height:100vh;
-    background:linear-gradient(135deg,#111,#3b0a45,#000);
-    color:white;
-    font-family:Arial,sans-serif;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:20px;
-}
-
-.container{
-    width:100%;
-    max-width:600px;
-    text-align:center;
-    padding:30px 20px;
-    border-radius:25px;
-    background:rgba(255,255,255,0.08);
-    backdrop-filter:blur(12px);
-    box-shadow:0 0 30px rgba(255,255,255,0.15);
-}
-
-h1{
-    font-size:32px;
-    margin-bottom:10px;
-}
-
-.subtitle{
-    color:#ccc;
-    margin-bottom:25px;
-}
-
-.lyrics{
-    line-height:2;
-    font-size:18px;
-    margin-bottom:25px;
-}
-
-button{
-    border:none;
-    padding:13px 28px;
-    border-radius:30px;
-    background:white;
-    color:#111;
-    font-size:16px;
-    font-weight:bold;
-    cursor:pointer;
-}
-
-button:active{
-    transform:scale(.95);
+.lyrics {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2;
+    font-size: 18px;
+    background: #222;
+    padding: 25px;
+    border-radius: 20px;
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<h1>🎵 My Lyrics 🎵</h1>
 
-    <h1>🎵 My Song 🎵</h1>
-    <p class="subtitle">Lyrics</p>
+<div class="lyrics">
 
-    <div class="lyrics">
-        Talab talab talab bas teri hai mujhe<br>
-        Nasoon mein tu nasha ban ke ghuma yunhi<br>
-        Meri mohabbat ka karna tu haq ye ada<br>
-        Meri hoke hamesha hi rehna<br>
-        Kabhi na kehna alvida<br><br>
+Talab talab talab bas teri hai mujhe<br>
+Nasoon mein tu nasha ban ke ghuma yunhi<br>
+Meri mohabbat ka karna tu haq ye ada<br>
+Meri hoke hamesha hi rehna<br>
+Kabhi na kehna alvida<br><br>
 
-        Meri subah ho tumhi aur tumhi sha
+Meri subah ho tumhi aur tumhi shaam ho
